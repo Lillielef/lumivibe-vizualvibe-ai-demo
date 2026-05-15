@@ -1,0 +1,50 @@
+{
+  "name": "vizualvibe-ai-demo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Lumivibe's AI-powered service discovery assistant",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "agent:start": "openclaw agent start --config agent/config.yaml",
+    "agent:stop": "openclaw agent stop",
+    "agent:status": "openclaw agent status",
+    "kb:ingest": "node scripts/ingest-knowledge.js",
+    "kb:reset": "node scripts/reset-vectors.js",
+    "deploy:demo": "vercel --prod",
+    "deploy:staging": "vercel"
+  },
+  "keywords": [
+    "ai",
+    "assistant",
+    "lumivibe",
+    "vizualvibe",
+    "openclaw",
+    "demo"
+  ],
+  "author": "Lumivibe Team",
+  "license": "MIT",
+  "dependencies": {
+    "next": "^14.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "lancedb": "^0.6.0",
+    "@openai/api": "^4.0.0",
+    "@anthropic-ai/sdk": "^0.17.0",
+    "openclaw": "latest"
+  },
+  "devDependencies": {
+    "eslint": "^8.0.0",
+    "eslint-config-next": "^14.0.0",
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
